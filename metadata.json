@@ -1,0 +1,6 @@
+{
+  "name": "BugBrief AI",
+  "description": "Connect your Jira workspace and turn scattered bug tickets into organized weekly reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
